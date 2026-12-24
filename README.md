@@ -10,9 +10,6 @@
   <a href="https://korya0.github.io/app-previews/">
     <img src="https://img.shields.io/badge/Live_Gallery-D91B21?style=for-the-badge" alt="Live Gallery" />
   </a>
-  <a href="https://github.com/Korya0/app-previews">
-    <img src="https://img.shields.io/badge/GitHub_Repo-091E30?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" />
-  </a>
 </p>
 
 </div>
@@ -46,38 +43,4 @@
     <!-- Add next project as a new <td> in this row (up to 3 per row), then start a new <tr> -->
   </tr>
 </table>
-</div>
-
-<img src="https://img.shields.io/badge/-%20-C8CBCD?style=flat-square" width="100%" height="2" alt="" />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/About-091E30?style=for-the-badge" alt="About" />
-</div>
-
-<br/>
-
-- كل معاينة = `<slug>/index.html` (الـ shell) + `<slug>/app/` (بناء Flutter web الحقيقي).
-- صفحة `index.html` في الجذر هي الفهرس اللي بيجمع كل المشاريع.
-- المعاينات مبنية بمهارة `app-preview`.
-
-<img src="https://img.shields.io/badge/-%20-C8CBCD?style=flat-square" width="100%" height="2" alt="" />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Run_Locally-091E30?style=for-the-badge" alt="Run Locally" />
-</div>
-
-<br/>
-
-```bash
-python -m http.server 8080 -d .
-```
-
-- Gallery: `http://localhost:8080/`
-- Project: `http://localhost:8080/<slug>/`
-
-> `file://` مش هيشتغل للمعاينة (Flutter web محتاج HTTP). افتحها من السيرفر المحلي أو من GitHub Pages.
-
-<div align="center">
-  <br/>
-  <sub>Made by Korya</sub>
 </div>
