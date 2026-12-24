@@ -16,9 +16,7 @@
 
 <img src="https://img.shields.io/badge/-%20-C8CBCD?style=flat-square" width="100%" height="2" alt="" />
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Projects-091E30?style=for-the-badge" alt="Projects" />
-</div>
+## Projects
 
 <br/>
 
