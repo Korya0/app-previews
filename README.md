@@ -38,6 +38,21 @@
         <img src="https://img.shields.io/badge/Source-091E30?style=flat-square&logo=github&logoColor=white" alt="Source" />
       </a>
     </td>
+    <td align="center" width="260">
+      <a href="https://korya0.github.io/app-previews/ico-stories-app/">
+        <img src="ico-stories-app/icon.png" width="110" alt="ICO Stories App" /><br/><br/>
+        <b>ICO Stories App</b>
+      </a>
+      <br/>
+      <sub>قصص تعليمية وتربوية للأطفال باللغة العربية</sub>
+      <br/><br/>
+      <a href="https://korya0.github.io/app-previews/ico-stories-app/">
+        <img src="https://img.shields.io/badge/Live_Preview-314973?style=flat-square" alt="Live Preview" />
+      </a>
+      <a href="https://github.com/Korya0/ico_story_app">
+        <img src="https://img.shields.io/badge/Source-091E30?style=flat-square&logo=github&logoColor=white" alt="Source" />
+      </a>
+    </td>
     <!-- Add next project as a new <td> in this row (up to 3 per row), then start a new <tr> -->
   </tr>
 </table>

@@ -35,7 +35,8 @@
   <div class="empty" id="empty">لسه مفيش معاينات. شغّل مهارة <code>app-preview</code> على أي مشروع وهتظهر هنا تلقائيًا.</div>
 </div>
 <script>
-const CARDS = [{"slug": "car-register", "name": "سجّل — Car Register", "tagline": "تسجيل وإدارة أرقام البروشورات", "icon": "./car-register/icon.png"}];
+const CARDS = [{"tagline":"تسجيل وإدارة أرقام البروشورات","icon":"./car-register/icon.png","name":"سجّل — Car Register","slug":"car-register"},
+{"tagline":"قصص تعليمية وتربوية للأطفال باللغة العربية مع قراءة PDF واستماع صوتي","icon":"./ico-stories-app/icon.png","name":"ICO Stories App","slug":"ico-stories-app"}];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const grid = document.getElementById('grid');
 grid.innerHTML = CARDS.map(c => `<a class="card" href="./${encodeURIComponent(c.slug)}/"><div class="icon">${c.icon ? `<img src="${esc(c.icon)}" alt="">` : `<span>${esc((c.name||'?')[0])}</span>`}</div><div><div class="name">${esc(c.name)}</div><div class="tag">${esc(c.tagline||'')}</div></div></a>`).join('');
